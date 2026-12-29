@@ -75,7 +75,7 @@ The snapshot includes selected resolution sources from the
 ([mirror](https://github.com/CBirkbeck/resolutionOfSingularities/tree/a3b7fb2d5c8451b026ddd92aa40477c26adc55db))
 and selected [AxiomMath Stacks](https://github.com/AxiomMath/Stacks/tree/f8e70c5dd04bfabcb423d5e325461f527c85a5d6)
 sources, including local adaptations for Lean 4.33.1. Files reusing Left to Solve proofs retain
-their source and credit comments. See [notices](notices/) for the associated notices.
+their source and credit comments. 
 
 The [Left to Solve problem](https://lefttosolve.com/p/KaplanskyUInvariant.u_invariant_values.variants.fifteen)
 has a [single-file submission format](https://lefttosolve.com/join.txt). This repository
