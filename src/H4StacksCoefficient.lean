@@ -1,0 +1,2 @@
+import StacksFrontier.AlgebraicGeometry.Chow.PrincipalDivisorPushforward
+#print axioms Stacks.Chow.properPushforward_principalDivisorCycle
